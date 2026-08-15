@@ -1,0 +1,5 @@
+# Core application has no third-party dependencies —
+# it runs on the Python 3.11+ standard library (sqlite3, hashlib, secrets).
+
+# Used for running the automated test suite:
+pytest>=8.0.0
